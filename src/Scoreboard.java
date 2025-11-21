@@ -24,4 +24,7 @@ public class Scoreboard {
     public String getScore(){
         return(score1 + "-" + score2 + "-" + active);
     }
+    public String winner(){
+        return(active);
+    }
 }
