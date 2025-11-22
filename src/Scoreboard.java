@@ -25,6 +25,8 @@ public class Scoreboard {
         return(score1 + "-" + score2 + "-" + active);
     }
     public String winner(){
-        return(active);
+        if (score1>score2) return team1;
+        if (score2>score1) return team2;
+        return null;
     }
 }
